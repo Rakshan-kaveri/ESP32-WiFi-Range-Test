@@ -1,6 +1,12 @@
 # ESP32 WiFi Range Test
 
+![ESP32 WiFi Range Test](docs/images/hero.png)
+
 Check whether an ESP32 stays connected to your home WiFi as you carry it to different floors (for example, from the ground floor up to the 3rd floor). It shows live signal strength, a quality rating and averages.
+
+## How it works
+
+![How it works](docs/images/how-it-works.png)
 
 ## Features
 - Connection status, with automatic reconnect and a log of every disconnect
@@ -23,7 +29,14 @@ Check whether an ESP32 stays connected to your home WiFi as you carry it to diff
 - Tap the floor button as you reach each floor so readings are saved under that floor.
 - In the Serial Monitor you can also type `0`–`3` to set the floor and `r` to reset the stats.
 
+## Phone dashboard
+
+![Phone dashboard](docs/images/phone-dashboard.png)
+
 ## Signal guide
+
+![Signal and LED guide](docs/images/signal-guide.png)
+
 | RSSI (dBm) | Quality |
 |---|---|
 | -55 or stronger | EXCELLENT |
@@ -33,3 +46,5 @@ Check whether an ESP32 stays connected to your home WiFi as you carry it to diff
 | below -80 | BAD |
 
 For a permanent installation, aim for an average of -72 dBm or better at the mounting spot.
+
+> The images in this README are illustrations, and the readings in them are example values.
